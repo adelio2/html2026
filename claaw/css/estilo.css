@@ -1,0 +1,35 @@
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    height: 50px;
+    overflow: hidden;
+    background-color: rgb(82, 75, 75);
+}
+li{
+    float: left;
+    border-right: 1px;
+    border-right-style:  solid;
+    border-right-color: rgb(31, 30, 30);
+
+}
+li a{
+    display:block;
+    color: rgb(31, 30, 30);
+    text-align: center;
+    padding: 15px;
+    text-decoration: none;
+    
+
+}
+li:last-child{
+    border-right: none;
+}
+.activo{
+    background-color: rgb(255,0,0);
+
+}
+li a:hover:not(.activo){
+    background-color: rgb(240, 240, 240);
+    color: rgb(141, 94, 94);
+}
